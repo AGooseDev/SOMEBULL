@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dj1n383y2002c"]
+
+[ext_resource type="Script" uid="uid://b855526b0erc7" path="res://addons/srcoder_fps_controller/assets/scenes/obj.gd" id="1_lybvj"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_c3fsq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wtbaa"]
+
+[node name="Obj" type="Node3D" unique_id=762281279 groups=["REGULAR"]]
+script = ExtResource("1_lybvj")
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=971878899 groups=["REGULAR"]]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=203132062]
+mesh = SubResource("BoxMesh_c3fsq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=1179865706]
+shape = SubResource("BoxShape3D_wtbaa")
